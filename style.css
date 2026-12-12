@@ -1,0 +1,9 @@
+body { margin: 0; background: #0B1220; color: #DCE4EF; font: 16px/1.65 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: .02em; }
+h2 { font-size: 19px; margin: 30px 0 8px; color: #5CCFE6; }
+.lead { color: #8E9BB3; margin-top: 0; }
+a { color: #5CCFE6; }
+code { background: #10203a; padding: 1px 6px; border-radius: 6px; font-size: 14px; }
+hr { border: 0; border-top: 1px solid #22314C; margin: 40px 0; }
+.links, .contact { margin-top: 28px; }
